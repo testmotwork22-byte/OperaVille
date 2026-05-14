@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opera Ville | Premium Real Estate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">
+      <img src="Opera Ville Logo.png" alt="Opera Ville Logo">
+    </a>
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="nav-menu-wrapper" id="navMenuWrapper">
+      <ul class="nav-links">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#planets">The 6 Planets</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="tel:+919820080503" class="nav-contact">Contact: +91 9820080503</a>
+        <a href="#contact" class="nav-cta">Book at ₹15L Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section 1: Hero -->
+  <header class="hero">
+    <video class="hero-video-bg" autoplay loop muted playsinline>
+      <source src="Opera Ville Header BG.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content fade-up">
+      <h1>Opera Ville: <em class="serif-italic">Elevate your lifestyle.</em></h1>
+      <p class="hero-subtitle">Where Premium Living meets Exceptional Investment opportunity.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Book Your Plot Today</a>
+        <a href="#contact" class="btn btn-secondary">Schedule a Site Visit</a>
+      </div>
+    </div>
+
+    <div class="hero-stats fade-up" style="animation-delay: 1s;">
+      <div class="stat-item">
+        <div class="stat-num">50</div>
+        <div class="stat-label">Acres of Prime Land</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">800+</div>
+        <div class="stat-label">Open Plots</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">24x7</div>
+        <div class="stat-label">Secure Gated Community</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">75%</div>
+        <div class="stat-label">Off Limited Offer</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Video Introduction -->
+  <section class="video-intro-section padding-global scroll-anim">
+    <div class="video-wrapper">
+      <div class="video-accent-glow"></div>
+      <div class="video-container" id="customVideoContainer">
+        <video id="promoVideo" src="WhatsApp Video 2026-05-05 at 10.52.57 AM.mp4" autoplay muted playsinline
+          loop></video>
+        <div class="custom-video-controls">
+          <button class="control-btn" id="playPauseBtn">
+            <svg viewBox="0 0 24 24" class="icon-pause">
+              <path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+            </svg>
+            <svg viewBox="0 0 24 24" class="icon-play" style="display:none;">
+              <path fill="currentColor" d="M8 5v14l11-7z" />
+            </svg>
+          </button>
+
+          <div class="progress-container" id="progressContainer">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+
+          <div class="time-display">
+            <span id="currentTime">0:00</span> / <span id="durationTime">0:00</span>
+          </div>
+
+          <button class="control-btn" id="muteBtn">
+            <svg viewBox="0 0 24 24" class="icon-muted">
+              <path fill="currentColor"
+                d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.87v2.06c2.89.86 5 3.54 5 6.81zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z" />
+            </svg>
+            <svg viewBox="0 0 24 24" class="icon-unmuted" style="display:none;">
+              <path fill="currentColor"
+                d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Overview -->
+  <section id="overview" class="overview-section padding-global scroll-anim">
+    <div class="overview-top">
+      <div class="overview-left">
+        <span class="section-tag dark">Project Overview</span>
+        <h2>A landmark integrated township designed for ultimate <em class="serif-italic">design freedom.</em></h2>
+        <p>A landmark 50-acre integrated township designed for both residential and commercial development. Whether
+          you're looking for an exclusive villa, a contemporary row house, or a high-visibility commercial plot, Opera
+          Ville offers complete design freedom to bring your vision to life.</p>
+      </div>
+      <div class="overview-right">
+        <div class="overview-badge">Master Planned</div>
+      </div>
+    </div>
+
+    <div class="property-grid">
+      <!-- Card 1 -->
+      <div class="property-card bg-1">
+        <div class="property-card-bg"
+          style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=600&auto=format&fit=crop');">
+        </div>
+        <div class="property-icon">🏡</div>
+        <div class="property-content">
+          <span class="property-tag">Custom Build</span>
+          <h4>Villa Plots</h4>
+          <p>Exclusive open plots for custom villa construction.</p>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="property-card bg-2">
+        <div class="property-card-bg"
+          style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=600&auto=format&fit=crop');">
+        </div>
+        <div class="property-icon">🏘️</div>
+        <div class="property-content">
+          <span class="property-tag">Community</span>
+          <h4>Row Houses</h4>
+          <p>Contemporary designs for spacious, close-knit community living.</p>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="property-card bg-3">
+        <div class="property-card-bg"
+          style="background-image: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=600&auto=format&fit=crop');">
+        </div>
+        <div class="property-icon">🏢</div>
+        <div class="property-content">
+          <span class="property-tag">Luxury</span>
+          <h4>Apartments</h4>
+          <p>Stylish apartments with high-end finishes and breathtaking views.</p>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="property-card bg-4">
+        <div class="property-card-bg"
+          style="background-image: url('https://images.unsplash.com/photo-1556156653-e5a7c69cc263?q=80&w=600&auto=format&fit=crop');">
+        </div>
+        <div class="property-icon">🏪</div>
+        <div class="property-content">
+          <span class="property-tag">Business</span>
+          <h4>Commercial Plots</h4>
+          <p>High-visibility retail corridors strategically positioned.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Planets -->
+  <section id="planets" class="planets-section padding-global scroll-anim">
+    <div style="text-align: center;">
+      <span class="section-tag">The 6 Planets</span>
+      <h2 style="font-size: 48px;">Discover our <em class="serif-italic">thematic zones.</em></h2>
+      <p class="section-desc light" style="margin: 1rem auto 0 auto;">A visually stunning township divided into six
+        unique lifestyle zones, using beautiful, nature-inspired design for each.</p>
+    </div>
+
+    <div class="planets-grid">
+      <div class="planet-card rose">
+        <span class="planet-icon">🌹</span>
+        <h3>Rose Planet</h3>
+        <span class="planet-tagline">Filled with beauty and love</span>
+        <p class="planet-desc">Experience a vibrant, passionate community designed around beautiful landscapes and
+          loving environments.</p>
+      </div>
+      <div class="planet-card orchid">
+        <span class="planet-icon">🌸</span>
+        <h3>Orchid Planet</h3>
+        <span class="planet-tagline">Refined elegance</span>
+        <p class="planet-desc">A symbol of sophistication, offering premium layouts and elegant streetscapes for refined
+          living.</p>
+      </div>
+      <div class="planet-card lily">
+        <span class="planet-icon">🪷</span>
+        <h3>Lily Planet</h3>
+        <span class="planet-tagline">Peace and balance</span>
+        <p class="planet-desc">Designed for pure relaxation, featuring meditation zones and perfectly balanced, calming
+          spaces.</p>
+      </div>
+      <div class="planet-card tulip">
+        <span class="planet-icon">🌷</span>
+        <h3>Tulip Planet</h3>
+        <span class="planet-tagline">Vibrant living</span>
+        <p class="planet-desc">Focused on colors, happiness, and vibrant community interaction with lively neighborhood
+          parks.</p>
+      </div>
+      <div class="planet-card cosmos">
+        <span class="planet-icon">✨</span>
+        <h3>Cosmos Planet</h3>
+        <span class="planet-tagline">Limitless possibilities</span>
+        <p class="planet-desc">Representing open skies and massive open spaces for boundless living and future growth.
+        </p>
+      </div>
+      <div class="planet-card jasmine">
+        <span class="planet-icon">🌼</span>
+        <h3>Jasmine Planet</h3>
+        <span class="planet-tagline">Simplicity and freshness</span>
+        <p class="planet-desc">A symbol of fresh beginnings, pure air, and simplistic, nature-connected living.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Amenities -->
+  <section id="amenities" class="amenities-section padding-global scroll-anim">
+    <span class="section-tag dark">Infrastructure & Green Living</span>
+    <h2 style="font-size: 48px;">A Complete <em class="serif-italic">Lifestyle Solution.</em></h2>
+
+    <div class="amenities-grid">
+      <div class="amenity-block">
+        <h3>Recreation & Wellness</h3>
+        <div class="amenity-list">
+          <div class="amenity-item">
+            <div class="amenity-icon">🏊‍♂️</div>
+            <div class="amenity-text">
+              <h5>Swimming Pool</h5>
+              <p>Resort-style aquatic center</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🏋️</div>
+            <div class="amenity-text">
+              <h5>Open Gym</h5>
+              <p>State-of-the-art fitness</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🏃</div>
+            <div class="amenity-text">
+              <h5>Jogging Track</h5>
+              <p>Lush scenic trails</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🎪</div>
+            <div class="amenity-text">
+              <h5>Multipurpose Hall</h5>
+              <p>For community events</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="amenity-block">
+        <h3>Smart Infrastructure</h3>
+        <div class="amenity-list">
+          <div class="amenity-item">
+            <div class="amenity-icon">🛣️</div>
+            <div class="amenity-text">
+              <h5>Wide Roads</h5>
+              <p>15m, 12m, and 9m internals</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">🌐</div>
+            <div class="amenity-text">
+              <h5>Fiber Optic</h5>
+              <p>High-speed connectivity</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">☀️</div>
+            <div class="amenity-text">
+              <h5>Solar Park</h5>
+              <p>Sustainable power</p>
+            </div>
+          </div>
+          <div class="amenity-item">
+            <div class="amenity-icon">👮</div>
+            <div class="amenity-text">
+              <h5>24x7 Security</h5>
+              <p>CCTV & Access Control</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="amenities-stats">
+      <div class="stat-item">
+        <div class="stat-num" style="color: var(--gold); font-family: var(--font-serif);">36,700</div>
+        <div class="stat-label">Sq.m Amenity Spaces</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" style="color: var(--gold); font-family: var(--font-serif);">24,800</div>
+        <div class="stat-label">Sq.m Recreational Open Space</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" style="color: var(--gold); font-family: var(--font-serif);">100%</div>
+        <div class="stat-label">Pollution-Free Environment</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Location -->
+  <section id="location" class="location-section padding-global scroll-anim">
+    <div class="location-grid">
+      <div class="location-map-wrapper">
+        <iframe
+          src="https://maps.google.com/maps?q=Valsang,+South+Solapur,+Maharashtra&t=m&z=13&ie=UTF8&iwloc=&output=embed"
+          width="100%" height="100%"
+          style="border:0; position: absolute; top: 0; left: 0; width: 100%; height: 100%; filter: invert(90%) hue-rotate(180deg) contrast(100%);"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="location-details">
+        <span class="section-tag">Seamless Connectivity</span>
+        <h2 style="font-size: 42px; margin-bottom: 32px;">Strategically positioned for <em class="serif-italic">rapid
+            growth.</em></h2>
+
+        <ul class="distance-list">
+          <li>
+            <span class="distance-name">Solapur & Akkalkot</span>
+            <span class="distance-val">15 km</span>
+          </li>
+          <li>
+            <span class="distance-name">Solapur Airport</span>
+            <span class="distance-val">20 mins</span>
+          </li>
+          <li>
+            <span class="distance-name">Kurnur Dam</span>
+            <span class="distance-val">14 mins</span>
+          </li>
+          <li>
+            <span class="distance-name">Solapur-Akkalkot Highway</span>
+            <span class="distance-val">Seamless Access</span>
+          </li>
+        </ul>
+
+        <div class="distance-matrix">
+          <div class="matrix-item">
+            <span class="city">Bijapur</span>
+            <span class="dist">90 km</span>
+          </div>
+          <div class="matrix-item">
+            <span class="city">Gulbarga</span>
+            <span class="dist">124 km</span>
+          </div>
+          <div class="matrix-item">
+            <span class="city">Pune</span>
+            <span class="dist">250 km</span>
+          </div>
+          <div class="matrix-item">
+            <span class="city">Hyderabad</span>
+            <span class="dist">310 km</span>
+          </div>
+          <div class="matrix-item">
+            <span class="city">Mumbai</span>
+            <span class="dist">400 km</span>
+          </div>
+          <div class="matrix-item">
+            <span class="city">Nasik</span>
+            <span class="dist">490 km</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Investment -->
+  <section id="investment" class="investment-section padding-global scroll-anim">
+    <span class="section-tag">Investment Opportunity</span>
+    <h2 style="font-size: 56px;">Secure Your <em class="serif-italic">Early Advantage.</em></h2>
+    <p class="section-desc light">Limited Time Exclusive Offer. Prices will converge to standard valuation soon.</p>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <span class="price-label">Special Offer</span>
+        <div class="price-val">₹30L</div>
+        <p style="color: var(--text-muted); font-size: 14px;">For selected investors</p>
+      </div>
+      <div class="price-card featured">
+        <span class="price-label">Introductory Entry Price</span>
+        <div class="price-val">₹15L</div>
+        <p style="color: var(--text-muted); font-size: 14px;">For early pioneers (Max 75% Discount). Highly Limited.</p>
+        <a href="#contact" class="btn btn-primary"
+          style="margin-top: 24px; width: 100%; display: block; text-align: center; box-sizing: border-box;">Book at
+          ₹15L</a>
+      </div>
+      <div class="price-card">
+        <span class="price-label">Standard Plot Value</span>
+        <div class="price-val">₹60L</div>
+        <p style="color: var(--text-muted); font-size: 14px;">Projected market rate</p>
+      </div>
+    </div>
+
+    <div class="roi-badge">
+      <strong>Exceptional ROI Potential:</strong> Early buyers at ₹15L stand to gain up to 4x returns as market rates
+      converge to the standard ₹60L valuation!
+    </div>
+  </section>
+
+  <!-- Section 7: Testimonials -->
+  <section class="testimonials-section padding-global scroll-anim">
+    <div style="text-align: center;">
+      <span class="section-tag">Trust & Community</span>
+      <h2 style="font-size: 42px;">What our <em class="serif-italic">pioneers say.</em></h2>
+
+      <div class="testimonial-lang-selector" style="margin-top: 24px; margin-bottom: 24px;">
+        <button class="lang-btn active" onclick="setTestimonialLang('en')">English</button>
+        <button class="lang-btn" onclick="setTestimonialLang('hi')">हिंदी</button>
+        <button class="lang-btn" onclick="setTestimonialLang('mr')">मराठी</button>
+      </div>
+    </div>
+
+    <div class="testimonial-carousel" id="testimonial-carousel">
+      <div class="testimonial-item active">
+        <img src="Fermin Lopez Testmonial.webp" alt="Testimonial" class="test-img">
+        <p class="test-quote">"Just by looking at the website, I got to know that Opera Ville is trustworthy. I really
+          like the website design and everything."</p>
+        <span class="test-author">Fermin Lopez</span>
+      </div>
+      <div class="testimonial-item">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop"
+          alt="Testimonial" class="test-img">
+        <p class="test-quote">"The 6 Planets theme and the massive 24,800 sq.m of open space is exactly the peaceful,
+          pollution-free environment we wanted to build our custom villa."</p>
+        <span class="test-author">Priya S.</span>
+      </div>
+      <div class="testimonial-item">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=200&auto=format&fit=crop"
+          alt="Testimonial" class="test-img">
+        <p class="test-quote">"The seamless connectivity to Solapur Airport and highways makes this not just a great
+          home, but a brilliant long-term asset."</p>
+        <span class="test-author">Vikram M.</span>
+      </div>
+
+      <div class="carousel-dots">
+        <div class="dot active" onclick="showSlide(0)"></div>
+        <div class="dot" onclick="showSlide(1)"></div>
+        <div class="dot" onclick="showSlide(2)"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Contact -->
+  <section id="contact" class="contact-section padding-global scroll-anim">
+    <div class="contact-container">
+      <div class="contact-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2 style="font-size: 48px;">Begin Your <em class="serif-italic">Journey.</em></h2>
+        <p class="section-desc light">Leave your details below and our luxury property consultants will get back to you
+          shortly.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="whatsapp-cta-wrapper">
+          <div class="whatsapp-card">
+            <div class="whatsapp-icon">
+              <svg viewBox="0 0 24 24" width="64" height="64" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+              </svg>
+            </div>
+            <h3 style="margin: 24px 0 16px 0; font-size: 32px; color: #25D366;">Chat on WhatsApp</h3>
+            <p style="color: var(--text-muted); margin-bottom: 32px; font-size: 16px; line-height: 1.6;">Skip the forms!
+              Connect with our luxury property consultants instantly on WhatsApp to receive brochures, current pricing,
+              and schedule your exclusive site visit.</p>
+            <a href="https://wa.me/919820080503" target="_blank" class="btn btn-whatsapp">Message +91 9820080503</a>
+          </div>
+        </div>
+
+        <div class="contact-info-wrapper">
+          <div class="contact-info-card">
+            <h4>Direct Contact</h4>
+            <div class="contact-links">
+              <a href="tel:+919820080503" class="contact-link-large">📞 +91 9820080503</a>
+              <a href="tel:+919860205220" class="contact-link-small">📞 +91 9860205220</a>
+              <a href="tel:+919595353511" class="contact-link-small">📞 +91 9595353511</a>
+            </div>
+          </div>
+
+          <div class="contact-info-card mt-24">
+            <h4>Locations</h4>
+            <div class="location-item">
+              <strong>Office:</strong>
+              <p>321/44 Maulana Manzil, Muslim Paccha Peth, Solapur North, Maharashtra - 413005</p>
+            </div>
+            <div class="location-item">
+              <strong>Site Address:</strong>
+              <p>Gat Nos. 94 to 104, near Valsang, Taluka South Solapur, District Solapur</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-logo">
+        <img src="Opera Ville Logo.png" alt="Opera Ville Logo" style="filter: brightness(0) invert(1);">
+        <p>A landmark 50-acre integrated township designed for premium living and exceptional investment opportunity.
+        </p>
+      </div>
+
+      <div class="footer-info">
+        <div class="info-block">
+          <h5>Project Details</h5>
+          <p><strong>Owner:</strong> Aasif Iqbal Abdus Sattar Shaikh</p>
+          <p><strong>Project Engineer:</strong> Tilak Diddi</p>
+        </div>
+        <div class="info-block">
+          <h5>Locations</h5>
+          <p><strong>Office:</strong> 321/44 Maulana Manzil, Muslim Paccha Peth, Solapur North, Maharashtra - 413005</p>
+          <p><strong>Site:</strong> Gat Nos. 94 to 104, near Valsang, Taluka South Solapur, District Solapur</p>
+        </div>
+        <div class="info-block" style="grid-column: span 2;">
+          <h5>Contact</h5>
+          <p><a href="tel:+919820080503" style="color: var(--text-muted); text-decoration: none;">+91 9820080503</a> |
+            +91 9860205220 | +91 9595353511</p>
+          <p><a href="http://www.operaville.com"
+              style="color: var(--gold); text-decoration: none;">www.operaville.com</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Opera Ville. All Rights Reserved.</p>
+      <p>Premium Real Estate</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
